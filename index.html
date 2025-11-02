@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🃏 Memory Match Game</h1>
+  <p>Moves: <span id="moves">0</span></p>
+  <div class="game-board"></div>
+
+  <div id="win-popup" class="hidden">
+    <h2>🎉 You Win!</h2>
+    <p>Total Moves: <span id="final-moves"></span></p>
+    <button onclick="location.reload()">Play Again</button>
+  </div>
+
+  <audio id="flip-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-quick-lock-sound-2854.mp3"></audio>
+  <audio id="match-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
